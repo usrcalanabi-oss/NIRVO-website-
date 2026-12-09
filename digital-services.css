@@ -1,0 +1,42 @@
+/* NIRVO Digital Services — premium service layer */
+.digital-services{position:relative;overflow:hidden;padding:clamp(76px,9vw,130px) clamp(22px,8vw,120px);background:radial-gradient(ellipse at 85% 8%,#2857a52b,transparent 36%),linear-gradient(145deg,#091326,#0a1020 58%,#081827);border-top:1px solid #1b3552;border-bottom:1px solid #1b3552}
+.digital-services:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#8bdff008 1px,transparent 1px),linear-gradient(90deg,#8bdff008 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,#000,transparent 88%);pointer-events:none}
+.ds-inner{position:relative;z-index:1;max-width:1400px;margin:auto}
+.ds-head{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-bottom:42px}
+.ds-kicker,.ds-card-tag{color:var(--cyan);font-size:10px;font-weight:700;letter-spacing:2.2px}
+.ds-head h2{font:600 clamp(38px,5vw,68px)/1.04 var(--display);letter-spacing:-2.8px;margin:17px 0 0}
+.ds-head h2 em,.ds-card h3 em{color:var(--cyan);font-style:normal}
+.ds-head>p{max-width:510px;color:#aabbd2;line-height:1.85;font-size:14px;margin:0 0 4px}
+.ds-offer{display:flex;align-items:center;gap:24px;padding:24px 28px;margin-bottom:24px;border:1px solid #3d6d8a;border-radius:18px;background:linear-gradient(105deg,#12304a,#10213b 58%,#111a35);box-shadow:0 20px 70px #0003}
+.ds-price{font:700 clamp(42px,6vw,68px)/1 var(--display);letter-spacing:-3px;color:#fff;white-space:nowrap}
+.ds-price small{display:block;font:700 9px var(--font);letter-spacing:2px;color:var(--cyan);margin-top:9px}
+.ds-offer-copy{border-left:1px solid #45617a;padding-left:24px}
+.ds-offer-copy b{display:block;font:600 19px var(--display);margin-bottom:6px}
+.ds-offer-copy p{margin:0;color:#aebed1;font-size:12px;line-height:1.7}
+.ds-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ds-card{min-height:220px;padding:25px;border:1px solid #263c59;border-radius:15px;background:linear-gradient(145deg,#111e34eF,#0c1528f2);transition:transform .25s,border-color .25s,background .25s}
+.ds-card:hover{transform:translateY(-5px);border-color:#5d9eaf;background:linear-gradient(145deg,#142b43,#0c182d)}
+.ds-card-icon{width:42px;height:42px;border:1px solid #3a6478;border-radius:12px;display:grid;place-items:center;color:var(--cyan);font-size:20px;margin:19px 0 17px;background:#69e7f50b}
+.ds-card h3{font:600 19px var(--display);margin:0 0 9px}
+.ds-card p{font-size:12px;line-height:1.8;color:#a7b7cc;margin:0}
+.ds-card-foot{display:block;margin-top:18px;color:#6fe0ef;font-size:9px;font-weight:700;letter-spacing:1.6px}
+.ds-bottom{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;margin-top:28px;align-items:stretch}
+.ds-note{padding:25px;border:1px solid #263b56;border-radius:15px;background:#0c172a}
+.ds-note h3{font:600 20px var(--display);margin:0 0 10px}
+.ds-note p{font-size:12px;color:#a9b9ce;line-height:1.8;margin:0}
+.ds-enquiry{padding:25px;border:1px solid #35617a;border-radius:15px;background:linear-gradient(135deg,#10243a,#0d192e)}
+.ds-enquiry-top{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:13px}
+.ds-enquiry-top b{font:600 20px var(--display)}
+.ds-enquiry-top span{font-size:9px;letter-spacing:1.5px;color:var(--cyan)}
+.ds-enquiry label{display:block;font-size:11px;color:#c6d5e6;margin-bottom:9px}
+.ds-enquiry textarea{display:block;width:100%;min-height:112px;resize:vertical;border:1px solid #36506d;border-radius:10px;background:#071323;color:#f4f7ff;padding:14px;font-size:13px;line-height:1.65;outline:none}
+.ds-enquiry textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #69e7f51a}
+.ds-enquiry textarea::placeholder{color:#71849d}
+.ds-enquiry-actions{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:13px}
+.ds-enquiry-actions small{font-size:10px;color:#91a6bf}
+.ds-send{border:0;border-radius:30px;padding:13px 20px;background:var(--cyan);color:#061421;font-weight:700;font-size:12px;cursor:pointer;transition:transform .2s,filter .2s}
+.ds-send:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.ds-trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:23px;color:#91a7c0;font-size:9px;letter-spacing:1.3px}
+.ds-trust span:before{content:"✓";color:var(--cyan);margin-right:8px}
+@media(max-width:850px){.ds-head,.ds-bottom{grid-template-columns:1fr;gap:20px}.ds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.digital-services{padding:70px 19px}.ds-head{gap:14px}.ds-head h2{letter-spacing:-1.8px}.ds-offer{align-items:flex-start;gap:15px;padding:19px}.ds-price{font-size:46px}.ds-offer-copy{padding-left:15px}.ds-offer-copy b{font-size:16px}.ds-grid{grid-template-columns:1fr}.ds-card{min-height:0}.ds-enquiry-top{align-items:flex-start;flex-direction:column;gap:6px}.ds-enquiry-actions{align-items:flex-start;flex-direction:column}.ds-send{width:100%}.ds-trust{gap:12px}}
