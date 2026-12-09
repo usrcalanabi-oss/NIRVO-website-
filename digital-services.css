@@ -40,3 +40,31 @@
 .ds-trust span:before{content:"✓";color:var(--cyan);margin-right:8px}
 @media(max-width:850px){.ds-head,.ds-bottom{grid-template-columns:1fr;gap:20px}.ds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.digital-services{padding:70px 19px}.ds-head{gap:14px}.ds-head h2{letter-spacing:-1.8px}.ds-offer{align-items:flex-start;gap:15px;padding:19px}.ds-price{font-size:46px}.ds-offer-copy{padding-left:15px}.ds-offer-copy b{font-size:16px}.ds-grid{grid-template-columns:1fr}.ds-card{min-height:0}.ds-enquiry-top{align-items:flex-start;flex-direction:column;gap:6px}.ds-enquiry-actions{align-items:flex-start;flex-direction:column}.ds-send{width:100%}.ds-trust{gap:12px}}
+
+/* Detailed customer enquiry and starter package */
+.ds-includes{padding:20px 24px;margin:-7px 0 24px;border:1px solid #29445f;border-radius:14px;background:#0b192b}
+.ds-includes>b{display:block;color:#73ddea;font-size:9px;letter-spacing:1.8px;margin-bottom:14px}
+.ds-includes>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.ds-includes>div span{font-size:11px;color:#d2e2f1}
+.ds-includes>small{display:block;margin-top:14px;color:#8ea4bd;font-size:10px;line-height:1.7}
+.ds-process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:25px}
+.ds-process>div{padding:19px;border:1px solid #243b56;border-radius:12px;background:#0c1728}
+.ds-process span{display:block;color:#69dce9;font-size:9px;letter-spacing:1.5px;margin-bottom:12px}
+.ds-process b{display:block;font:600 14px var(--display);margin-bottom:7px}
+.ds-process small{display:block;color:#9eafc4;font-size:10px;line-height:1.65}
+.ds-form-intro{font-size:11px;line-height:1.7;color:#a8bad0;margin:0 0 17px}
+.ds-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ds-enquiry .ds-form-grid label{display:block;margin:0;color:#c6d5e6;font-size:10px;letter-spacing:.2px}
+.ds-enquiry .ds-form-grid input,.ds-enquiry .ds-form-grid select,.ds-enquiry .ds-form-grid textarea{display:block;width:100%;margin-top:7px;min-height:43px;padding:11px 12px;border:1px solid #354e6b;border-radius:8px;background:#071323;color:#eef5ff;font:400 12px var(--font);outline:none}
+.ds-enquiry .ds-form-grid textarea{min-height:120px;resize:vertical;line-height:1.6}
+.ds-enquiry .ds-form-grid input:focus,.ds-enquiry .ds-form-grid select:focus,.ds-enquiry .ds-form-grid textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #69e7f51a}
+.ds-enquiry .ds-form-grid input::placeholder,.ds-enquiry .ds-form-grid textarea::placeholder{color:#71849d}
+.ds-enquiry .ds-form-grid select option{background:#0b192b;color:#fff}
+.ds-wide{grid-column:1/-1}
+.ds-enquiry-actions{margin-top:18px}
+.ds-privacy{font-size:9px;line-height:1.6;color:#8298b2;margin:13px 0 0}
+.ds-contact-mini{display:flex;flex-wrap:wrap;gap:15px;margin-top:18px}
+.ds-contact-mini a{color:#70dfeb;font-size:11px;text-decoration:none}
+.ds-contact-mini a:hover{text-decoration:underline}
+@media(max-width:850px){.ds-process{grid-template-columns:repeat(2,minmax(0,1fr))}.ds-includes>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ds-form-grid{grid-template-columns:1fr}.ds-wide{grid-column:auto}.ds-process{grid-template-columns:1fr 1fr}.ds-includes>div{grid-template-columns:1fr}.ds-enquiry .ds-form-grid input,.ds-enquiry .ds-form-grid select{min-height:46px}}
