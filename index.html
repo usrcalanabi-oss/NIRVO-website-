@@ -7,7 +7,8 @@
 <title>NIRVO — Create. Build. Solve.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">\n<link rel="stylesheet" href="digital-services.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="digital-services.css">\n<link rel="stylesheet" href="nirvo-assist.css">
 </head>
 <body class="page-home">
 <div class="nirvo-loader" id="nirvoLoader" role="status" aria-label="Loading NIRVO"><div class="loader-atmosphere" aria-hidden="true"><span></span><span></span><span></span></div><div class="loader-top"><span class="loader-brand-mini"><img src="nirvo-logo.svg" alt="">NIRVO <i>/ ENGINEERING</i></span><span class="loader-build"><b></b> SYSTEM INITIALIZING</span></div><div class="loader-content"><div class="loader-symbol-wrap"><span class="loader-orbit loader-orbit-one"></span><span class="loader-orbit loader-orbit-two"></span><span class="loader-scan"></span><img class="loader-logo" src="nirvo-logo.svg" alt="NIRVO logo"><span class="loader-index">N° 001</span></div><div class="loader-wordmark">NIRVO<span>.</span></div><div class="loader-tagline">CREATE <i>·</i> BUILD <i>·</i> SOLVE</div><div class="loader-message">Engineering the next possibility.</div><div class="loader-track"><span></span></div><div class="loader-status"><span>INITIALIZING EXPERIENCE</span><span>PLEASE WAIT</span></div><div class="loader-steps"><span class="active">01 <i>IDENTITY</i></span><span>02 <i>INTERFACE</i></span><span>03 <i>SYSTEMS</i></span><span>04 <i>READY</i></span></div></div><div class="loader-bottom"><span>ENGINEERED IN KERALA · INDIA</span><span>© NIRVO 2026</span></div></div><div class="announcement">ENGINEERED FOR WHAT'S NEXT <span>✦</span> DESIGNED IN KERALA, INDIA</div>
@@ -143,8 +144,23 @@
 <section class="contact-section" id="contact"><div class="section-label">05 — LET'S TALK</div><div class="contact-grid"><div><h2>Your idea.<br>Our <em>next build.</em></h2><p>Tell us about a product, project or technology challenge. We'll get back to you.</p><div class="contact-details"><a href="tel:+919447682486">+91 94476 82486</a><a href="mailto:usrcalanabi@gmail.com">usrcalanabi@gmail.com</a><a href="https://instagram.com/nirvo_yx" target="_blank" rel="noopener noreferrer">Instagram · @nirvo_yx ↗</a><span>Pallikunnu, Wayanad, Kerala, India</span></div></div><form id="enquiryForm"><label>Your name<input name="name" required placeholder="Full name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label><label>What are you interested in?<select name="interest"><option>Product enquiry</option><option>Custom development</option><option>Robotics & automation</option><option>AI & computing</option><option>Partnership</option></select></label><label>Tell us more<textarea name="message" required rows="4" placeholder="Describe what you need..."></textarea></label><button class="primary submit" type="submit">Send enquiry <span>↗</span></button><small class="form-note">Your enquiry is submitted securely to NIRVO. We will contact you using the details you provide.</small></form></div></section>
 </main>
 <footer><a class="brand footer-brand" href="#home"><img src="nirvo-logo.svg" alt="NIRVO logo"><span>NIRVO<small>CREATE · BUILD · SOLVE</small></span></a><p>Engineered for what’s next.</p><a class="footer-social" href="https://instagram.com/nirvo_yx" target="_blank" rel="noopener noreferrer">Instagram&nbsp; @nirvo_yx ↗</a><div>© <span id="year"></span> NIRVO. All rights reserved.</div></footer>
-<div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3>Your cart <span id="drawerCount">(0)</span></h3><button id="cartClose" class="close-btn">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your next build starts here.<br>Your cart is empty.</p></div><div class="cart-foot"><div class="subtotal"><span>Estimated subtotal</span><b id="subtotal">₹0</b></div><small>Final pricing, shipping and taxes will be confirmed before payment.</small><button id="checkoutBtn" class="primary submit">Continue to enquiry ↗</button></div></aside>
+
+<!-- NIRVO Local Assist: browser-based FAQ + WhatsApp handoff -->
+<div class="nirvo-assist" id="nirvoAssist">
+ <button class="nirvo-assist-launch" id="nirvoAssistLaunch" type="button" aria-expanded="false" aria-controls="nirvoAssistPanel"><span class="assist-pulse"></span><span><b>NIRVO Assist</b><small>Quick answers · WhatsApp support</small></span><span class="assist-launch-icon">✦</span></button>
+ <section class="nirvo-assist-panel" id="nirvoAssistPanel" aria-label="NIRVO Quick Assist" hidden>
+  <header class="assist-head"><div class="assist-avatar">N.</div><div><b>NIRVO Quick Assist</b><small><i></i> Local FAQ system · No external AI API</small></div><button type="button" id="nirvoAssistClose" aria-label="Close assistant">×</button></header>
+  <div class="assist-chat" id="nirvoAssistChat" aria-live="polite"><div class="assist-message bot"><b>NIRVO Assist</b><p>Hi! Welcome to NIRVO. I can help with products, website services, orders and technology enquiries. What would you like to know?</p></div></div>
+  <div class="assist-topics"><button type="button" data-assist-topic="products">Products</button><button type="button" data-assist-topic="website">Website services</button><button type="button" data-assist-topic="orders">Orders</button><button type="button" data-assist-topic="technology">Technology</button></div>
+  <form class="assist-compose" id="nirvoAssistForm"><label class="sr-only" for="nirvoAssistInput">Type a message</label><input id="nirvoAssistInput" maxlength="1000" placeholder="Type your message..." autocomplete="off" required><button type="submit" aria-label="Get a quick answer">Send</button></form>
+  <button class="assist-whatsapp" id="nirvoAssistWhatsApp" type="button">Send a message to NIRVO on WhatsApp ↗</button>
+  <p class="assist-note">Quick Assist uses saved answers in this browser. For anything specific, message our team directly.</p>
+ </section>
+</div>
+\n<div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3>Your cart <span id="drawerCount">(0)</span></h3><button id="cartClose" class="close-btn">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your next build starts here.<br>Your cart is empty.</p></div><div class="cart-foot"><div class="subtotal"><span>Estimated subtotal</span><b id="subtotal">₹0</b></div><small>Final pricing, shipping and taxes will be confirmed before payment.</small><button id="checkoutBtn" class="primary submit">Continue to enquiry ↗</button></div></aside>
 <div class="modal" id="productModal"><button class="close-btn modal-close" id="modalClose">×</button><div id="modalContent"></div></div>
-\n
-<script src="app.js"></script>\n<script src="digital-services.js"></script>
+
+
+<script src="app.js"></script>
+<script src="digital-services.js"></script>\n<script src="nirvo-assist.js"></script>
 </body></html>
